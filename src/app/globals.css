@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* LumoraLabs Main Agency Palette */
+  --color-lumora-orange: #f9570e;
+  --color-lumora-orange-dark: #df4a08;
+  --color-lumora-orange-soft: #fff1e9;
+  --color-lumora-charcoal: #141414;
+  --color-lumora-ink: #1f1f1f;
+  --color-lumora-muted: #5a5652;
+  --color-lumora-cream: #f8f5f0;
+  --color-lumora-surface: #fdfbf8;
+  --color-lumora-border: #e5dfd5;
+
+  /* Solvanta Energy Palette (Deep Navy / White / Controlled Lime) */
+  --color-solvanta-navy: #0b192c;
+  --color-solvanta-navy-light: #152a45;
+  --color-solvanta-slate: #475569;
+  --color-solvanta-surface: #f4f7fa;
+  --color-solvanta-lime: #65d42e;
+  --color-solvanta-lime-dark: #4fb31f;
+
+  /* Havenstone Realty Palette (Ivory / Charcoal / Muted Gold) */
+  --color-haven-ivory: #faf8f4;
+  --color-haven-stone: #f0ebe2;
+  --color-haven-charcoal: #1b1b1b;
+  --color-haven-muted: #66615a;
+  --color-haven-gold: #b6925a;
+  --color-haven-gold-dark: #977643;
+  --color-haven-border: #e3dcd0;
+
+  /* PureSpace Facilities Palette (White / Navy / Soft Grey / Subtle Teal) */
+  --color-pure-navy: #102a43;
+  --color-pure-navy-light: #243b53;
+  --color-pure-grey: #f1f5f9;
+  --color-pure-border: #dce4ec;
+  --color-pure-slate: #486581;
+  --color-pure-teal: #0d9488;
+  --color-pure-teal-dark: #0f766e;
+
+  /* Font Stacks */
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-solvanta: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-serif-luxury: var(--font-fraunces), Georgia, serif;
+  --font-corporate: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f5f0;
+  color: #141414;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Clear accessible focus ring across all interactive elements */
+:focus-visible {
+  outline: 2px solid #f9570e;
+  outline-offset: 2px;
+}
+
+.font-solvanta {
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+}
+
+.font-luxury {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+.font-corporate {
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
